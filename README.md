@@ -10,7 +10,7 @@
 
 ### 1. ดึงโปรเจกต์ลงเครื่องใหม่
 ```bash
-git clone <URL_ของ_GIT_REPO_คุณ> Skills
+git clone https://github.com/piranadaa/ai-skills.git Skills
 cd Skills
 ```
 
