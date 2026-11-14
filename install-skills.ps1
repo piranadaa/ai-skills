@@ -1,4 +1,4 @@
-# Install all skills to Antigravity Global Skills directory on Windows
+﻿# Install all skills to Antigravity Global Skills directory on Windows
 $ErrorActionPreference = "Stop"
 
 $SourceDir = Join-Path $PSScriptRoot ".agents\skills"
@@ -17,6 +17,6 @@ foreach ($Skill in $Skills) {
     $Count++
 }
 
-Write-Host "✅ ติดตั้ง Skills ทั้งหมด $Count รายการ ลงใน Global Skills เรียบร้อยแล้ว!" -ForegroundColor Green
-Write-Host "📂 ตำแหน่ง: $GlobalGeminiSkills" -ForegroundColor Cyan
-Write-Host "💡 สามารถเรียกใช้งานได้จากทุกโปรเจกต์ในเครื่องนี้ทันที" -ForegroundColor Yellow
+Write-Host "Success: Installed all $Count skills to Global Skills directory!" -ForegroundColor Green
+Write-Host "Location: $GlobalGeminiSkills" -ForegroundColor Cyan
+Write-Host "All projects on this machine can now use these skills." -ForegroundColor Yellow
