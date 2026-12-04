@@ -9,6 +9,8 @@ Architecture and execution blueprint for cloning or building a production-grade 
 
 For copy-ready code patterns (`Constants.gs`, Two-Phase Fast Acknowledge, Email Reply ACK with 6-Digit PIN, Daily Reminder Queue + Deduplication, and Liquid Glass Dropdown Engine), read [`references/code-templates.md`](references/code-templates.md).
 
+For complete HTML templates (`Index.html`, `Acknowledge.html`), Liquid Glass CSS tokens, frontend SPA engine, and step-by-step cloning instructions, activate or refer to the **`iib-app-builder`** skill.
+
 ---
 
 ## 1. 23-File Modular File Structure (Clasp-Ready)

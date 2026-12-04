@@ -1,8 +1,8 @@
-# คู่มือการใช้งาน AI Skills (Global & Workspace) — รวมทั้งหมด 93 Skills
+# คู่มือการใช้งาน AI Skills (Global & Workspace) — รวมทั้งหมด 98 Skills
 
 ระบบ **Global Skills** ถูกติดตั้งไว้ที่โฟลเดอร์กลางของเครื่อง:
 📂 `~/.gemini/config/skills/` (บน Windows คือ `C:\Users\<ชื่อผู้ใช้>\.gemini\config\skills\`)
-และเก็บชุดสมบูรณ์ทั้งหมด **93 Skills** ไว้ในโฟลเดอร์ `.agents/skills/` ของโปรเจกต์นี้
+และเก็บชุดสมบูรณ์ทั้งหมด **98 Skills** ไว้ในโฟลเดอร์ `.agents/skills/` ของโปรเจกต์นี้
 
 ---
 
@@ -89,6 +89,10 @@ Skill นี้ออกแบบมาเพื่อสอนทักษะ�
 | **`liquid-glass-design`** | อัตโนมัติ | ออกแบบ Liquid Glass UI สไตล์ iOS 26 (SwiftUI, UIKit, WidgetKit) | *"ช่วยเขียน UI แบบกระจก Liquid Glass สำหรับ SwiftUI"* |
 | **`grilling`** | อัตโนมัติ / `/` | ซักถามและท้าทายการตัดสินใจ/สถาปัตยกรรมอย่างเข้มงวดเพื่อหาจุดบกพร่อง | *"ช่วย Grill ไอเดียนี้หน่อย คิดว่าจะใช้ Redis เก็บแคช"* |
 | **`writing-for-agents`** | อัตโนมัติ | เขียนกฎระเบียบหรือแนวทางการทำงานสำหรับ AI Agent (`AGENTS.md`) | *"ช่วยเขียนเอกสาร Skill หรือ AGENTS.md สำหรับงานนี้"* |
+| **`gas-gmail-alias-sender`** | อัตโนมัติ / `/` | ตั้งค่า Google Apps Script (GAS) ให้ส่งอีเมลในนามคนอื่นผ่าน Gmail Alias + Reply-To | `/gas-gmail-alias-sender` หรือ *"ตั้งค่าส่งอีเมล GAS ผ่าน Gmail Alias"* |
+| **`iib-app-builder`** | อัตโนมัติ / `/` | สร้าง/โคลนเว็บแอป Enterprise GAS + Liquid Glass UI สไตล์ AirAsia IIB System | `/iib-app-builder` หรือ *"สร้างเว็บแอปตามสถาปัตยกรรม IIB"* |
+| **`gas-enterprise-ack-app`** | อัตโนมัติ | พิมพ์เขียวสถาปัตยกรรม 23 ไฟล์สำหรับระบบกระจายเอกสารและรับทราบ (GAS + Sheets) | *"วางโครงสร้างระบบรับทราบเอกสารบน GAS"* |
+| **`gs-acknowledgement-system`** | อัตโนมัติ | กฎธุรกิจและโครงสร้างระบบ AirAsia GS Acknowledgement (IIB Distribution) | *"แก้ไขระบบ GS Acknowledgement ตามกฎ SLA"* |
 | **`teach`** | คำสั่ง `/` | โหมดครูสอนส่วนตัว สร้างบทเรียนและแบบทดสอบ HTML | `/teach <หัวข้อ>` |
 | **`improve-codebase-architecture`** | คำสั่ง `/` | สแกนสถาปัตยกรรมโค้ดทั้งระบบและออกรายงาน HTML | `/improve-codebase-architecture` |
 | **`wait-what`** | คำสั่ง `/` | สั่งให้ AI หยุดและอธิบายหัวข้อก่อนหน้าใหม่อีกครั้ง | `/wait-what` |

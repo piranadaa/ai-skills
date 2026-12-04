@@ -5,6 +5,8 @@ description: Domain knowledge, 23-file modular GAS architecture, business rules,
 
 # AirAsia GS Acknowledgement System & Modular App Blueprint
 
+> **Tip:** For copy-ready HTML templates (`Index.html`, `Acknowledge.html`), Liquid Glass CSS design tokens, frontend JavaScript engine, and cloning runbook, activate the **`iib-app-builder`** skill.
+
 ## 1. Overview & Stack
 Enterprise document distribution, acknowledgement tracking, 5-day SLA enforcement, and multi-station audit web application built on **Google Apps Script (GAS) + Google Sheets (7 tabs) + Google Drive**.
 
