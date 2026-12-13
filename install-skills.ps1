@@ -13,7 +13,10 @@ $Count = 0
 
 foreach ($Skill in $Skills) {
     $Dest = Join-Path $GlobalGeminiSkills $Skill.Name
-    Copy-Item -Path $Skill.FullName -Destination $Dest -Recurse -Force
+    if (!(Test-Path $Dest)) {
+        New-Item -ItemType Directory -Path $Dest -Force | Out-Null
+    }
+    Copy-Item -Path (Join-Path $Skill.FullName "*") -Destination $Dest -Recurse -Force
     $Count++
 }
 

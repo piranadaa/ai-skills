@@ -1,8 +1,8 @@
-# คู่มือการใช้งาน AI Skills (Global & Workspace) — รวมทั้งหมด 98 Skills
+# คู่มือการใช้งาน AI Skills (Global & Workspace) — รวมทั้งหมด 100 Skills
 
 ระบบ **Global Skills** ถูกติดตั้งไว้ที่โฟลเดอร์กลางของเครื่อง:
 📂 `~/.gemini/config/skills/` (บน Windows คือ `C:\Users\<ชื่อผู้ใช้>\.gemini\config\skills\`)
-และเก็บชุดสมบูรณ์ทั้งหมด **98 Skills** ไว้ในโฟลเดอร์ `.agents/skills/` ของโปรเจกต์นี้
+และเก็บชุดสมบูรณ์ทั้งหมด **100 Skills** ไว้ในโฟลเดอร์ `.agents/skills/` ของโปรเจกต์นี้
 
 ---
 
